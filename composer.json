@@ -1,0 +1,9 @@
+{
+    "require": {
+        "sendgrid/sendgrid": "*",
+        "phpmailer/phpmailer": "*",
+        "tecnickcom/tcpdf": "*",
+        "phpoffice/phpexcel": "^1.8",
+        "phpoffice/phpspreadsheet": "^4.1"
+    }
+}

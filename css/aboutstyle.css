@@ -1,0 +1,203 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #000;
+    scroll-behavior: smooth;
+}
+
+/* header {
+    position: sticky;
+    top: 0;
+    display: flex;
+    font-size: larger;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px;
+    background: #000;
+    color: #fff;
+    z-index: 1000;
+    font-weight: bold;
+}
+
+header nav a {
+    margin: 0 15px;
+    color: #fff;
+    font-size: larger;
+    text-decoration: none;
+    font-weight: bold;
+}*/
+
+section {
+    padding: 50px 20px;
+    text-align: center;
+    background: #fff;
+    margin: 20px auto;
+    width: 100%;
+    max-width: 1450px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+} 
+
+.hero {
+    background: linear-gradient(180deg, #00AAAD, #B2D235);
+    color: #fff;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.hero button {
+    padding: 10px 20px;
+    font-size: 1em;
+    color: #fff;
+    background: #000;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.services {
+    background: linear-gradient(180deg, #B2D235, #00AAAD);
+    padding: 50px 20px;
+    border-radius: 12px;
+}
+
+.services h2 {
+    margin-bottom: 30px;
+    color: #fff;
+}
+
+.service-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.service-list button {
+    width: 80%;
+    max-width: 400px;
+    padding: 15px;
+    font-size: 1em;
+    color: #000;
+    background: #cfe9bf;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.service-list button:hover {
+    background: #b2d235;
+    color: #fff;
+}
+
+.view-all {
+    margin-top: 20px;
+    width: 80%;
+    max-width: 400px;
+    padding: 15px;
+    font-size: 1em;
+    color: #fff;
+    background: #000;
+    border: 1px solid #000;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.view-all:hover {
+    background: #000;
+    color: #fff;
+}
+
+.contact {
+    background: linear-gradient(180deg, #B2D235, #00AAAD);
+    padding: 50px 20px;
+    border-radius: 12px;
+    color: #000;
+}
+
+.contact h2 {
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    margin: 10px 0;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contact-form input, .contact-form textarea, .contact-form button {
+    width: 80%;
+    max-width: 400px;
+    padding: 15px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+.contact-form button {
+    background: #000;
+    color: #fff;
+    cursor: pointer;
+    border: none;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #000;
+    color: #fff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+    header nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    header nav a {
+        margin: 5px;
+    }
+    .hero h1 {
+        font-size: 2em;
+    }
+    .hero {
+        padding: 50px 20px;
+    }
+    .services {
+        padding: 30px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    header nav a {
+        font-size: medium;
+    }
+    .hero h1 {
+        font-size: 1.5em;
+    }
+    .hero button {
+        font-size: 0.9em;
+    }
+    section {
+        padding: 20px 10px;
+    }
+}

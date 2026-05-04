@@ -1,0 +1,212 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+
+.admin-container {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.stats {
+    margin-bottom: 20px;
+}
+
+.user-management table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.user-management th, .user-management td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.user-management th {
+    background-color: #f4f4f4;
+}
+
+.logout-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 20px;
+    background-color: #e74c3c;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    text-align: center;
+}
+/* Common button styles */
+.btn {
+    padding: 10px 20px;
+    margin: 5px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.view-btn {
+    background-color: #4CAF50; /* Green for view */
+    color: white;
+    border: 1px solid #4CAF50;
+}
+
+.view-btn:hover {
+    background-color: #45a049;
+    border-color: #45a049;
+}
+
+.edit-btn {
+    background-color: #FF9800; /* Orange for edit */
+    color: white;
+    border: 1px solid #FF9800;
+}
+
+.edit-btn:hover {
+    background-color: #fb8c00;
+    border-color: #fb8c00;
+}
+
+.delete-btn {
+    background-color: #f44336; /* Red for delete */
+    color: white;
+    border: 1px solid #f44336;
+}
+
+.delete-btn:hover {
+    background-color: #e53935;
+    border-color: #e53935;
+}
+/* General form styling */
+form {
+    display: inline-block;
+    margin: 0;
+    padding: 0;
+}
+
+/* Dropdown styling */
+form select {
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    background-color: #f9f9f9;
+    color: #333;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+form select:focus {
+    border-color: #007bff;
+    outline: none;
+    background-color: #fff;
+}
+
+/* On hover effect */
+form select:hover {
+    border-color: #0056b3;
+    background-color: #f1f1f1;
+}
+
+/* Add some spacing around the form */
+form {
+    margin-right: 10px;
+}
+
+/* Styling buttons (View, Edit, Delete) */
+form .btn {
+    display: inline-block;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: none;
+    margin-left: 5px;
+    transition: background-color 0.3s ease;
+}
+
+form .view-btn {
+    background-color: #28a745;
+    color: #fff;
+}
+
+form .view-btn:hover {
+    background-color: #218838;
+}
+
+form .edit-btn {
+    background-color: #007bff;
+    color: #fff;
+}
+
+form .edit-btn:hover {
+    background-color: #0056b3;
+}
+
+form .delete-btn {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+form .delete-btn:hover {
+    background-color: #c82333;
+}
+.notifications {
+    margin-top: 20px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+.notifications h2 {
+    margin: 0 0 10px;
+    font-size: 18px;
+}
+
+.notifications ul {
+    list-style: none;
+    padding: 0;
+}
+
+.notifications ul li {
+    padding: 5px 0;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+}
+
+.notifications ul li:last-child {
+    border-bottom: none;
+}
+
+.notifications .time {
+    font-size: 12px;
+    color: #999;
+}
+
+.notifications .mark-read-btn {
+    background: none;
+    border: none;
+    color: blue;
+    cursor: pointer;
+    text-decoration: underline;
+}
